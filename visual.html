@@ -12,7 +12,7 @@ button,select{font:inherit;cursor:pointer;border:1px solid #b5c7ce;background:wh
 <div class="grid"><article><div class="line"><small id="counter"></small><div class="dots"><b></b><b></b><b></b></div></div>
 <div id="diagram"></div><div class="key">Gehra hara = jis value par dhyaan dena hai</div><div aria-live="polite"><p id="note"></p><div id="focus"></div></div>
 <div class="line"><button id="rewind">← Peechhe</button><button id="play">▶ Play</button><button id="advance" class="go">Agla step →</button></div>
-</article><article class="code"><div class="line"><small>JAVA 17</small><small id="ln"></small></div><pre id="code"></pre><p id="helper"></p></article></div>
+</article><article class="code"><div class="line"><a id="runnable" style="color:#ffdf9a;font-weight:bold" href="book.html">Java file + tests ↗</a><small>JAVA 17</small><small id="ln"></small></div><pre id="code"></pre><p id="helper"></p></article></div>
 <div class="note"><small>PATTERN KAISE PEHCHAANEIN</small><h3 id="clue"></h3><p id="proof"></p><p id="cost"></p></div>
 <details id="check" class="note"><summary id="quiz"></summary><p id="answer"></p></details>
 <footer><p><a href="https://github.com/ashvins1912/Dsa-notes/blob/main/VisualDSA.java">Poora Java source aur tests</a> · JDK 17+ par <code>java VisualDSA.java</code> run karo.</p><p class="key">Har example mein teen selected states hain. Pehle agla change predict karo, phir step dekho. Code ko Java class ke andar use karo. Shared helpers bhi source mein hain.</p></footer>
@@ -38,7 +38,7 @@ function draw(){
 }
 function render(){
  stop();step=0;current=Math.max(0,list.findIndex(x=>x.id===Number(location.hash.slice(1))));
- const d=list[current];$('select').value=d.id;
+ const d=list[current];$('runnable').href='book.html#j'+d.id;$('select').value=d.id;
  for(const k of ['task','name','proof','clue','cost','answer'])$(k).textContent=d[k];
  $('quiz').textContent='Khud batao · '+d.quiz;$('check').open=false;
  $('group').textContent=d.num+' / 60   ·   '+d.group;
